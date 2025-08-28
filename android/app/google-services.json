@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "636665633224",
+    "project_id": "myapp-notification-8f9c3",
+    "storage_bucket": "myapp-notification-8f9c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:636665633224:android:c4539ff8e92f8e3b0308fd",
+        "android_client_info": {
+          "package_name": "com.example.digipin_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEJROKiVRiM81sOjPdyybGsdFXo9joxXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
